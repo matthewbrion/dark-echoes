@@ -1,0 +1,11 @@
+.app-layout {
+    display: flex;
+}
+
+.episode-list {
+    flex: 1;
+}
+
+.details {
+    flex: 3;
+}

@@ -5,10 +5,10 @@ export default function App() {
   const [episodes] = useState(episodeList)
   const [selectedEpisode, setSelectedEpisode] = useState();
   return (
-  <>
+  <div className="app-layout">
   <EpisodeList episodes={episodes} onSelect={setSelectedEpisode}/>
   <EpisodeDetails episode={selectedEpisode}/>
-  </>
+  </div>
 )}
 
 function EpisodeList({episodes, onSelect}) {
