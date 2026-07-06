@@ -19,15 +19,21 @@ body {
     height: 100vh;
 }
 
+ul {
+    list-style-type: none;
+}
+
 .episode-list {
     flex: 1;
     background-color: var(--surface-list);
+    padding: 1em;
 }
 
 .details {
     flex: 3;
+    padding: 1em;
 }
 
 .selected {
-    
+    border: 2px solid  var(--accent-current);
 }
