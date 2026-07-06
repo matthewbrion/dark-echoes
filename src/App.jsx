@@ -6,17 +6,17 @@ export default function App() {
   const [selectedEpisode, setSelectedEpisode] = useState();
   return (
   <div className="app-layout">
-  <EpisodeList episodes={episodes} onSelect={setSelectedEpisode}/>
+  <EpisodeList episodes={episodes} onSelect={setSelectedEpisode} selectedEpisode={selectedEpisode}/>
   <EpisodeDetails episode={selectedEpisode}/>
   </div>
 )}
 
-function EpisodeList({episodes, onSelect}) {
+function EpisodeList({episodes, onSelect, selectedEpisode}) {
   return (
     <section className="episode-list">
       <ul>
         {episodes.map((episode) => (
-          <li key={episode.id} onClick={() => onSelect(episode)}>
+          <li key={episode.id} onClick={() => onSelect(episode)} className={episode.id === selectedEpisode?.id ? "selected" : ""}>
             {episode.title}
           </li>
         ))}
