@@ -1,9 +1,27 @@
+:root {
+    --bg: #1b1D27;
+    --surface-list: #22242E;
+    --text-primary: #C9BDA7;
+    --text-secondary: #AEA491;
+    --border: #828489;
+    --accent-current: #E09854;
+    --on-accent-current: #14121A;
+    --accent-muted: #7C7190;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text-primary);
+}
+
 .app-layout {
     display: flex;
+    height: 100vh;
 }
 
 .episode-list {
     flex: 1;
+    background-color: var(--surface-list);
 }
 
 .details {
